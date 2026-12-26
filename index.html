@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pian Barucci, azienda agricola biologica nel Mugello</title>
-<meta name="description" content="Azienda agricola biologica a San Piero, nel Mugello, dal 1960. Una casa da prenotare a 25 km da Firenze, bandane e la vita del podere.">
+<meta name="description" content="Azienda agricola biologica a San Piero, nel Mugello, dal 1960. Una casa da prenotare a 25 km da Firenze, i progetti del Design Lab e la vita del podere.">
 <link rel="canonical" href="https://pianbarucci.com/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="it_IT">
 <meta property="og:site_name" content="Pian Barucci">
 <meta property="og:title" content="Pian Barucci, azienda agricola biologica nel Mugello">
-<meta property="og:description" content="Azienda agricola biologica a San Piero, nel Mugello, dal 1960. Una casa da prenotare a 25 km da Firenze, bandane e la vita del podere.">
+<meta property="og:description" content="Azienda agricola biologica a San Piero, nel Mugello, dal 1960. Una casa da prenotare a 25 km da Firenze, i progetti del Design Lab e la vita del podere.">
 <meta property="og:url" content="https://pianbarucci.com/">
 <meta property="og:image" content="https://pianbarucci.com/img/hero-salopette-neve.jpg">
 <link rel="icon" href="/img/logo-mask.svg" type="image/svg+xml">
@@ -27,40 +27,41 @@
   <div class="links">
     <button class="ink mob" id="menuBtn" aria-expanded="false" aria-controls="mnav">Menu</button>
     <a href="soggiorna.html" class="ink" data-nav="soggiorna">Soggiorna</a>
-    <a href="#shop" class="ink" data-nav="shop">Shop</a>
+    <a href="#design-lab" class="ink" data-nav="design-lab">Design Lab</a>
     <a href="#bosco" class="ink" data-nav="bosco">Bosco</a>
     <a href="chi-siamo.html" class="ink" data-nav="chi-siamo">Chi siamo</a>
   </div>
   <div class="links">
     <a href="#attivita" class="ink" data-nav="attivita">Attività</a>
     <a href="#podere" class="ink" data-nav="podere">People</a>
+    <a href="shop.html" class="ink" data-nav="shop">Shop</a>
   </div>
 </nav>
 <div class="mnav" id="mnav">
   <a href="soggiorna.html">Soggiorna</a>
-  <a href="#shop">Shop</a>
+  <a href="#design-lab">Design Lab</a>
   <a href="#bosco">Bosco</a>
   <a href="chi-siamo.html">Chi siamo</a>
   <a href="#attivita">Attività</a>
   <a href="#podere">People</a>
+  <a href="shop.html">Shop</a>
 </div>
 
 <header class="hero" id="top">
   <img src="/img/hero-salopette-neve.jpg" alt="Due salopette, una in denim e una in canvas marrone, appese a testa in giù su un filo nella vigna innevata" id="heroMedia">
   <div class="cap pad">
     <h1 class="serif">L'inverno a Pian Barucci</h1>
-    <div class="cta u"><a href="#shop">Scopri lo shop</a><a href="soggiorna.html">Prenota la casa</a></div>
+    <div class="cta u"><a href="#design-lab">Scopri il Design Lab</a><a href="soggiorna.html">Prenota la casa</a></div>
   </div>
 </header>
 
-<section id="shop" class="pad">
+<section id="design-lab" class="pad">
   <div class="shead">
-    <h2 class="serif">Shop now</h2>
-    <div class="filters u" role="group" aria-label="Filtra per categoria" id="chips" hidden></div>
+    <h2 class="serif">Design Lab</h2>
+    <p class="intro">Progetti nati al podere: il bosco, l'orto, la stalla e il legno diventano stampe, ricami e oggetti.</p>
   </div>
-  <!-- I prodotti si modificano in src/ts/data/products.ts -->
-  <div class="grid" id="grid"></div>
-  <p class="note shopnote">Per informazioni sui prodotti scrivi a <a href="mailto:pianbarucci@gmail.com">pianbarucci@gmail.com</a>.</p>
+  <!-- I progetti si modificano in src/ts/data/projects.ts -->
+  <div class="projects" id="projects"></div>
 </section>
 
 <section id="bosco" class="pad">
@@ -83,7 +84,7 @@
   <div class="txt">
     <h2 class="serif">Un altro tipo di tela</h2>
     <p>Salopette da lavoro, recuperate e lavate, poi ricamate a mano con quello che cresce intorno a noi: carote dell'orto, finocchio selvatico, fiori di campo. Le usiamo in vigna, in stalla e tra le arnie prima di metterle in vendita.</p>
-    <a class="u" href="#shop">Shop</a>
+    <a class="u" href="#design-lab">Design Lab</a>
   </div>
   <div class="ph duo" id="storyMedia">
     <figure><video src="/video/story.mp4" poster="/img/story-poster.jpg" muted loop playsinline preload="metadata" aria-label="Raccolta delle uova al pollaio con il cane nella tasca della salopette"></video><figcaption class="u">Al pollaio · <a href="https://www.instagram.com/stories/highlights/18069861896231122/">storie</a></figcaption></figure>
@@ -135,7 +136,7 @@
 <footer class="pad u">
   <div class="cols">
     <span class="footlogo" aria-hidden="true"></span>
-    <div><h4>Shop</h4><ul><li><a href="#shop">Shop</a></li></ul></div>
+    <div><h4>Design</h4><ul><li><a href="#design-lab">Design Lab</a></li><li><a href="shop.html">Shop</a></li></ul></div>
     <div><h4>Podere</h4><ul><li><a href="#bosco">Bosco</a></li><li><a href="chi-siamo.html">Chi siamo</a></li><li><a href="soggiorna.html">Soggiorna</a></li><li><a href="#attivita">Attività</a></li><li><a href="#podere">People</a></li></ul></div>
     <div><h4>Contatti</h4><ul><li><a href="https://www.instagram.com/pianbarucci/">Instagram</a></li><li><a href="https://www.airbnb.it/rooms/19380032">Airbnb</a></li><li><a href="mailto:pianbarucci@gmail.com" style="text-transform:none">pianbarucci@gmail.com</a></li></ul></div>
   </div>

@@ -41,7 +41,8 @@ button,select{font:inherit;color:inherit}
 .mnav.open{display:flex}
 .mnav a{font-family:"Instrument Serif",Georgia,serif;font-size:32px;line-height:1.1;padding:12px 0;border:0;border-bottom:1px solid var(--line);background:none;text-align:left;color:var(--ink);cursor:pointer}
 .mnav a:last-child{border-bottom:0}
-@media(max-width:700px){.nav .links>a{display:none}.nav .mob{display:inline-block}.flogo{width:64px}}
+@media(max-width:860px){.nav .links>a{display:none}.nav .mob{display:inline-block}}
+@media(max-width:700px){.flogo{width:64px}}
 
 /* ---------- Apertura ---------- */
 .hero{position:relative;height:min(88svh,900px);min-height:480px;background:#cfd3d6;color:#fff;overflow:hidden}
@@ -52,26 +53,39 @@ button,select{font:inherit;color:inherit}
 .hero .cta{display:flex;gap:20px}
 .hero .cta a{border-bottom:1px solid #fff;padding-bottom:2px}
 
-/* ---------- Shop ---------- */
+/* ---------- Design Lab ---------- */
 .shead{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 24px;padding-block:clamp(40px,6vw,80px) 18px}
-.filters{display:flex;gap:18px;overflow-x:auto}
-.filters button{flex:none;background:none;border:0;padding:10px 0;cursor:pointer;color:var(--soft);border-bottom:1px solid transparent}
-.filters button[aria-pressed=true]{color:var(--ink);border-color:var(--ink)}
-.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
-@media(max-width:1000px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:700px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.card{display:flex;flex-direction:column}
-.pic{position:relative;aspect-ratio:4/5;background:var(--tile);overflow:hidden}
-.pic>img,.pic>svg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .35s}
-.pic .alt{opacity:0}
-.card:hover .pic .alt{opacity:1}
-.pic .tag{position:absolute;top:10px;left:10px;z-index:2;background:var(--bg);padding:3px 8px}
-.dots{position:absolute;top:10px;right:10px;z-index:3;display:flex;gap:2px}.dots button{width:22px;height:22px;border:0;background:none;cursor:pointer;padding:0;display:grid;place-items:center}.dots button::after{content:"";width:8px;height:8px;border-radius:50%;border:1px solid #0008;background:#fff8}.dots button[aria-pressed=true]::after{background:#000}
-.shopnote{padding:0 10px 8px}.shopnote a{text-decoration:underline}
-.meta{padding:10px 10px 22px}
-.meta h3{font:inherit;margin:0}
-.meta p{margin:2px 0 0}
-.meta .desc{color:var(--soft);font-size:13px;margin-top:4px;max-width:34em}
+#design-lab .intro{margin:0;max-width:34em;color:var(--soft)}
+.projects{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(40px,6vw,88px) 8px;align-items:end}
+.project{grid-column:span 7}
+.project:nth-child(4n+2),.project:nth-child(4n+3){grid-column:span 5}
+.plate{aspect-ratio:1;background:var(--tile);overflow:hidden}
+.project:nth-child(4n+2) .plate{aspect-ratio:4/5}
+.plate img{width:100%;height:100%;object-fit:cover}
+.thumbs{display:flex;gap:8px;margin-top:8px}
+.thumbs button{width:56px;height:70px;padding:0;border:0;background:var(--tile);cursor:pointer;opacity:.55;transition:opacity .2s}
+.thumbs button:hover,.thumbs button[aria-pressed=true]{opacity:1}
+.thumbs button[aria-pressed=true]{box-shadow:0 3px 0 var(--ink)}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.label{padding-top:16px;max-width:32em}
+.label p{margin:0;color:var(--soft)}
+.label h3{font-size:clamp(28px,3vw,40px);margin:4px 0 8px}
+@media(max-width:700px){.projects .project{grid-column:1/-1}.projects .project .plate{aspect-ratio:1}}
+
+/* ---------- Shop in costruzione ----------
+   Senza animazioni (preferenza del visitatore) il logo appare già completo. */
+#shop-lavori{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding-block:150px 60px}
+#shop-lavori h1{font-size:clamp(40px,6vw,84px);margin-top:28px}
+#shop-lavori p{margin:14px 0 26px;max-width:30em;font-size:17px;color:var(--soft)}
+#shop-lavori .cta{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+#shop-lavori .btn{padding-inline:24px}
+.cantiere{width:min(460px,82vw);overflow:visible;fill:var(--ink)}
+.cantiere .cow{stroke:var(--ink);stroke-width:.5;stroke-dasharray:1;animation:contorno 9s linear infinite}
+.cantiere .eye{transform-box:fill-box;transform-origin:center;animation:occhio 9s linear infinite}
+.cantiere .letters path{stroke:var(--ink);stroke-width:.5;stroke-dasharray:1 2;animation:lettera 9s linear infinite both;animation-delay:calc(var(--i)*.17s)}
+@keyframes contorno{0%{stroke-dashoffset:1;fill-opacity:0;animation-timing-function:ease-in-out}20%{stroke-dashoffset:0;fill-opacity:0}26%,90%{stroke-dashoffset:0;fill-opacity:1;opacity:1}96%,100%{stroke-dashoffset:0;fill-opacity:1;opacity:0}}
+@keyframes occhio{0%,24%{transform:scale(0)}28%,58%{transform:scale(1)}59.5%{transform:scale(1,.1)}61%,72%{transform:scale(1)}73.5%{transform:scale(1,.1)}75%,90%{transform:scale(1);opacity:1}96%,100%{transform:scale(1);opacity:0}}
+@keyframes lettera{0%,10%{stroke-dashoffset:1.02;fill-opacity:0;animation-timing-function:ease-in-out}26%{stroke-dashoffset:0;fill-opacity:0;stroke-width:.5}32%,73%{stroke-dashoffset:0;stroke-width:0;fill-opacity:1;opacity:1}79%,100%{stroke-dashoffset:0;stroke-width:0;fill-opacity:1;opacity:0}}
 
 /* ---------- Bosco (fototrappola) ---------- */
 #bosco{margin-top:clamp(40px,6vw,90px);background:#0d0d0c;color:#ecebe6;padding-block:clamp(28px,4vw,56px)}

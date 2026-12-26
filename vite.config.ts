@@ -13,6 +13,7 @@ export default defineConfig({
         home: page('./index.html'),
         soggiorna: page('./soggiorna.html'),
         chiSiamo: page('./chi-siamo.html'),
+        shop: page('./shop.html'),
       },
     },
   },

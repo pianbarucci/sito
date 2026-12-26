@@ -1,14 +1,15 @@
 # Pian Barucci
 
-> Azienda agricola biologica a San Piero a Sieve, nel Mugello (Firenze, Toscana), attiva dal 1960. Alleva mucche da latte, coltiva vigna, orto e prati da fieno, tiene le api, affitta una casa nel podere e propone bandane e altri oggetti legati alla vita dell'azienda.
+> Azienda agricola biologica a San Piero a Sieve, nel Mugello (Firenze, Toscana), attiva dal 1960. Alleva mucche da latte, coltiva vigna, orto e prati da fieno, tiene le api, affitta una casa nel podere e cura progetti di design legati alla natura e alla vita dell'azienda.
 
 Il sito è in italiano. È una vetrina: non si acquista e non si paga online. La disponibilità della casa non è indicata nel sito e va verificata su Airbnb o via email.
 
 ## Pagine
 
-- [Home](https://pianbarucci.com/): prodotti, video della fototrappola nel bosco, attività e foto del podere
+- [Home](https://pianbarucci.com/): Design Lab con i progetti di design, video della fototrappola nel bosco, attività e foto del podere
 - [Soggiorna](https://pianbarucci.com/soggiorna.html): la casa dell'agriturismo, foto degli interni, scelta delle date e contatti
 - [Chi siamo](https://pianbarucci.com/chi-siamo.html): la storia del podere, dalla mezzadria alla famiglia Vignini, e il modo di fare agricoltura
+- [Shop](https://pianbarucci.com/shop.html): in costruzione, non ancora attivo
 
 ## La casa
 
