@@ -2,7 +2,7 @@ name: Pubblica su GitHub Pages
 
 on:
   push:
-    branches: [main]
+    branches: [main, sito_simo]
   workflow_dispatch:
 
 permissions:
