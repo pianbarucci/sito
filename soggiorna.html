@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soggiorna, Agriturismo Pian Barucci</title>
+<meta name="description" content="Casa indipendente nel podere, fino a 5 ospiti: due camere, due bagni, cucina e balcone. A 25 km da Firenze.">
+<link rel="canonical" href="https://pianbarucci.com/soggiorna.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="Pian Barucci">
+<meta property="og:title" content="Soggiorna, Agriturismo Pian Barucci">
+<meta property="og:description" content="Casa indipendente nel podere, fino a 5 ospiti: due camere, due bagni, cucina e balcone. A 25 km da Firenze.">
+<meta property="og:url" content="https://pianbarucci.com/soggiorna.html">
+<meta property="og:image" content="https://pianbarucci.com/img/casa-bnb4.jpg">
+<link rel="icon" href="/img/logo-mask.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/src/styles/style.css">
+<script type="module" src="/src/ts/main.ts"></script>
+</head>
+<body data-page="soggiorna">
+<div class="bar u" aria-label="Azienda agricola biologica dal 1960, San Piero, Mugello. Sempre avanti."><div class="track"><div class="seq"><span>Azienda agricola biologica dal 1960 · San Piero, Mugello</span><span>—— SEMPRE AVANTI ——</span><span>ALWAYS FORWARD</span><span>TOUJOURS EN AVANT</span><span>IMMER VORWÄRTS</span><span>SIEMPRE ADELANTE</span><span>永远向前</span><span>常に前へ</span><span>HER ZAMAN İLERİ</span><span>ВСЕГДА ВПЕРЁД</span></div><div class="seq" aria-hidden="true"><span>Azienda agricola biologica dal 1960 · San Piero, Mugello</span><span>—— SEMPRE AVANTI ——</span><span>ALWAYS FORWARD</span><span>TOUJOURS EN AVANT</span><span>IMMER VORWÄRTS</span><span>SIEMPRE ADELANTE</span><span>永远向前</span><span>常に前へ</span><span>HER ZAMAN İLERİ</span><span>ВСЕГДА ВПЕРЁД</span></div></div></div>
+<nav class="nav pad u" aria-label="Principale">
+  <a href="index.html" class="flogo" aria-label="Pian Barucci, torna all'inizio"></a>
+  <div class="links">
+    <button class="ink mob" id="menuBtn" aria-expanded="false" aria-controls="mnav">Menu</button>
+    <a href="soggiorna.html" class="ink" data-nav="soggiorna">Soggiorna</a>
+    <a href="index.html#shop" class="ink" data-nav="shop">Shop</a>
+    <a href="index.html#bosco" class="ink" data-nav="bosco">Bosco</a>
+    <a href="chi-siamo.html" class="ink" data-nav="chi-siamo">Chi siamo</a>
+  </div>
+  <div class="links">
+    <a href="index.html#attivita" class="ink" data-nav="attivita">Attività</a>
+    <a href="index.html#podere" class="ink" data-nav="podere">People</a>
+  </div>
+</nav>
+<div class="mnav" id="mnav">
+  <a href="soggiorna.html">Soggiorna</a>
+  <a href="index.html#shop">Shop</a>
+  <a href="index.html#bosco">Bosco</a>
+  <a href="chi-siamo.html">Chi siamo</a>
+  <a href="index.html#attivita">Attività</a>
+  <a href="index.html#podere">People</a>
+</div>
+
+<section id="soggiorna">
+  <div class="top">
+    <div class="ph"><img src="/img/casa-bnb4.jpg" alt="La casa del B&amp;B, color ocra con balcone e porta finestra ad arco, sotto il bosco" loading="lazy" style="object-position:50% 50%"></div>
+    <div class="txt">
+      <a class="back u" href="index.html">← Torna al sito</a>
+      <div><h1 class="serif">Agriturismo Pian Barucci</h1><p class="u" style="margin:10px 0 0;color:var(--soft)">25 km da Firenze</p></div>
+      <p class="lead">Una casa indipendente nel podere, con vista sulle colline fiorentine. Al piano terra cucina, bagno e camera; al primo piano la seconda camera, un altro bagno e il balcone.</p>
+      <ul class="specs u">
+        <li>Fino a 5 ospiti<span>Casa intera</span></li>
+        <li>2 camere<span>Matrimoniale + singolo, due singoli</span></li>
+        <li>2 bagni<span>Uno per piano</span></li>
+        <li>4,95 su Airbnb<span>135 recensioni</span></li>
+        <li>25 km<span>Da Firenze</span></li>
+        <li>5 minuti<span>In auto dalla stazione</span></li>
+      </ul>
+      <p class="amen">Cucina, Wi-Fi, aria condizionata, lavatrice, parcheggio gratuito, balcone e cortile, spazio di lavoro.</p>
+    </div>
+  </div>
+  <div class="inside pad">
+    <div class="ih"><h3 class="serif" style="font-size:32px;margin:0">La casa, dentro</h3><div><button id="sPrev" aria-label="Foto precedenti">←</button><button id="sNext" aria-label="Foto successive">→</button></div></div>
+    <div class="strip u" id="strip"></div>
+  </div>
+  <div class="booking pad">
+    <div>
+      <div class="calhead">
+        <h3 class="serif">Scegli le date</h3>
+        <button id="prev" aria-label="Mese precedente">←</button>
+        <button id="next" aria-label="Mese successivo">→</button>
+      </div>
+      <div class="months u" id="months"></div>
+      <p class="note">Il calendario non mostra le notti già occupate: la disponibilità si verifica su Airbnb o scrivendoci.</p>
+    </div>
+    <div class="side u">
+      <div class="dates"><div><small>Arrivo</small><b id="inLabel">Scegli</b></div><div><small>Partenza</small><b id="outLabel">Scegli</b></div></div>
+      <div class="guests"><small style="margin:0">Ospiti</small><div><button id="gMinus" aria-label="Meno ospiti">−</button><b id="gCount">2</b><button id="gPlus" aria-label="Più ospiti">+</button></div></div>
+      <div id="summary" style="min-height:3em;text-transform:none;font-size:15px">Scegli il giorno di arrivo sul calendario.</div>
+      <a class="btn fill" id="bookLink" href="https://www.airbnb.it/rooms/19380032">Verifica e prenota su Airbnb</a>
+      <a class="btn" id="mailLink" href="mailto:pianbarucci@gmail.com">Scrivici per le date</a>
+      <span class="note" style="text-transform:none">pianbarucci@gmail.com</span>
+    </div>
+  </div>
+</section>
+<div class="lb u" id="lb" role="dialog" aria-modal="true" aria-label="Foto della casa"><img id="lbImg" alt=""><p id="lbCap"></p><button class="x" id="lbX" aria-label="Chiudi">×</button><button class="pv" id="lbP" aria-label="Foto precedente">←</button><button class="nx" id="lbN" aria-label="Foto successiva">→</button></div>
+
+<footer class="pad u">
+  <div class="cols">
+    <span class="footlogo" aria-hidden="true"></span>
+    <div><h4>Shop</h4><ul><li><a href="index.html#shop">Shop</a></li></ul></div>
+    <div><h4>Podere</h4><ul><li><a href="index.html#bosco">Bosco</a></li><li><a href="chi-siamo.html">Chi siamo</a></li><li><a href="soggiorna.html">Soggiorna</a></li><li><a href="index.html#attivita">Attività</a></li><li><a href="index.html#podere">People</a></li></ul></div>
+    <div><h4>Contatti</h4><ul><li><a href="https://www.instagram.com/pianbarucci/">Instagram</a></li><li><a href="https://www.airbnb.it/rooms/19380032">Airbnb</a></li><li><a href="mailto:pianbarucci@gmail.com" style="text-transform:none">pianbarucci@gmail.com</a></li></ul></div>
+  </div>
+  <div class="legal">© 2026 Pian Barucci · San Piero (FI), Mugello, Toscana</div>
+</footer>
+</body>
+</html>

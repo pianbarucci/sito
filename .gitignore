@@ -1,0 +1,21 @@
+# Dipendenze: si ricreano con npm install
+node_modules/
+
+# Sito compilato: lo ricrea GitHub a ogni pubblicazione
+dist/
+
+# Dati privati
+.env
+.env.*
+*.local
+
+# Log
+*.log
+
+# Sistema ed editor
+.DS_Store
+.vscode/
+.idea/
+
+# Configurazione locale dell'anteprima
+.claude/

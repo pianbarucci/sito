@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pian Barucci, azienda agricola biologica nel Mugello</title>
+<meta name="description" content="Azienda agricola biologica a San Piero, nel Mugello, dal 1960. Una casa da prenotare a 25 km da Firenze, bandane e la vita del podere.">
+<link rel="canonical" href="https://pianbarucci.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="Pian Barucci">
+<meta property="og:title" content="Pian Barucci, azienda agricola biologica nel Mugello">
+<meta property="og:description" content="Azienda agricola biologica a San Piero, nel Mugello, dal 1960. Una casa da prenotare a 25 km da Firenze, bandane e la vita del podere.">
+<meta property="og:url" content="https://pianbarucci.com/">
+<meta property="og:image" content="https://pianbarucci.com/img/hero-salopette-neve.jpg">
+<link rel="icon" href="/img/logo-mask.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/src/styles/style.css">
+<script type="module" src="/src/ts/main.ts"></script>
+</head>
+<body data-page="home">
+<div class="bar u" aria-label="Azienda agricola biologica dal 1960, San Piero, Mugello. Sempre avanti."><div class="track"><div class="seq"><span>Azienda agricola biologica dal 1960 · San Piero, Mugello</span><span>—— SEMPRE AVANTI ——</span><span>ALWAYS FORWARD</span><span>TOUJOURS EN AVANT</span><span>IMMER VORWÄRTS</span><span>SIEMPRE ADELANTE</span><span>永远向前</span><span>常に前へ</span><span>HER ZAMAN İLERİ</span><span>ВСЕГДА ВПЕРЁД</span></div><div class="seq" aria-hidden="true"><span>Azienda agricola biologica dal 1960 · San Piero, Mugello</span><span>—— SEMPRE AVANTI ——</span><span>ALWAYS FORWARD</span><span>TOUJOURS EN AVANT</span><span>IMMER VORWÄRTS</span><span>SIEMPRE ADELANTE</span><span>永远向前</span><span>常に前へ</span><span>HER ZAMAN İLERİ</span><span>ВСЕГДА ВПЕРЁД</span></div></div></div>
+<nav class="nav pad u" aria-label="Principale">
+  <a href="#top" class="flogo" aria-label="Pian Barucci, torna all'inizio"></a>
+  <div class="links">
+    <button class="ink mob" id="menuBtn" aria-expanded="false" aria-controls="mnav">Menu</button>
+    <a href="soggiorna.html" class="ink" data-nav="soggiorna">Soggiorna</a>
+    <a href="#shop" class="ink" data-nav="shop">Shop</a>
+    <a href="#bosco" class="ink" data-nav="bosco">Bosco</a>
+    <a href="chi-siamo.html" class="ink" data-nav="chi-siamo">Chi siamo</a>
+  </div>
+  <div class="links">
+    <a href="#attivita" class="ink" data-nav="attivita">Attività</a>
+    <a href="#podere" class="ink" data-nav="podere">People</a>
+  </div>
+</nav>
+<div class="mnav" id="mnav">
+  <a href="soggiorna.html">Soggiorna</a>
+  <a href="#shop">Shop</a>
+  <a href="#bosco">Bosco</a>
+  <a href="chi-siamo.html">Chi siamo</a>
+  <a href="#attivita">Attività</a>
+  <a href="#podere">People</a>
+</div>
+
+<header class="hero" id="top">
+  <img src="/img/hero-salopette-neve.jpg" alt="Due salopette, una in denim e una in canvas marrone, appese a testa in giù su un filo nella vigna innevata" id="heroMedia">
+  <div class="cap pad">
+    <h1 class="serif">L'inverno a Pian Barucci</h1>
+    <div class="cta u"><a href="#shop">Scopri lo shop</a><a href="soggiorna.html">Prenota la casa</a></div>
+  </div>
+</header>
+
+<section id="shop" class="pad">
+  <div class="shead">
+    <h2 class="serif">Shop now</h2>
+    <div class="filters u" role="group" aria-label="Filtra per categoria" id="chips" hidden></div>
+  </div>
+  <!-- I prodotti si modificano in src/ts/data/products.ts -->
+  <div class="grid" id="grid"></div>
+  <p class="note shopnote">Per informazioni sui prodotti scrivi a <a href="mailto:pianbarucci@gmail.com">pianbarucci@gmail.com</a>.</p>
+</section>
+
+<section id="bosco" class="pad">
+  <div class="shead">
+    <h2 class="serif">Vita notturna</h2>
+    <span class="u" style="color:#b5b3ab">Fototrappola · giugno – ottobre 2026</span>
+  </div>
+  <div class="film">
+    <video id="trap" vite-ignore src="video/fototrappola.mp4" poster="img/fototrappola-poster.jpg" muted loop playsinline preload="metadata" aria-label="Montaggio delle riprese della fototrappola: cinghiali, daini e lupi nel bosco"></video>
+    <div class="ctl u"><button id="trapPlay">Riproduci</button><button id="trapSound" aria-pressed="false">Audio: off</button><button id="trapFull">Schermo intero</button></div>
+  </div>
+  <div class="info u">
+    <p style="text-transform:none">Una fototrappola sotto le querce, a pochi passi dalla casa. Da trenta uscite abbiamo tenuto solo i momenti in cui qualcuno attraversa l'inquadratura: cinghiali con i piccoli, daini, maschi che si sfidano, lupi e altri visitatori notturni. Un minuto e mezzo, senza pause.</p>
+    <a href="https://www.instagram.com/pianbarucci/reel/Dbi-MxKour1/"><b>Wild forest</b><span>Reel su Instagram →</span></a>
+    <a href="https://www.instagram.com/stories/highlights/18108931874081679/"><b>Fototrappola</b><span>Storie in evidenza →</span></a>
+  </div>
+</section>
+
+<section class="story">
+  <div class="txt">
+    <h2 class="serif">Un altro tipo di tela</h2>
+    <p>Salopette da lavoro, recuperate e lavate, poi ricamate a mano con quello che cresce intorno a noi: carote dell'orto, finocchio selvatico, fiori di campo. Le usiamo in vigna, in stalla e tra le arnie prima di metterle in vendita.</p>
+    <a class="u" href="#shop">Shop</a>
+  </div>
+  <div class="ph duo" id="storyMedia">
+    <figure><video src="/video/story.mp4" poster="/img/story-poster.jpg" muted loop playsinline preload="metadata" aria-label="Raccolta delle uova al pollaio con il cane nella tasca della salopette"></video><figcaption class="u">Al pollaio · <a href="https://www.instagram.com/stories/highlights/18069861896231122/">storie</a></figcaption></figure>
+    <figure><video src="/video/reel.mp4" poster="/img/reel-poster.jpg" muted loop playsinline preload="metadata" aria-label="Ricamo a macchina di margherite su una giacca"></video><figcaption class="u">Il ricamo · <a href="https://www.instagram.com/p/DgS9D3VIWsV/">reel</a></figcaption></figure>
+  </div>
+</section>
+
+<section id="attivita" class="pad">
+  <div class="shead">
+    <h2 class="serif">Attività</h2>
+    <a class="u" href="https://www.instagram.com/pianbarucci/reels/">Tutti i reel su Instagram</a>
+  </div>
+  <div class="reels" id="reels"></div>
+</section>
+
+<section id="podere" class="pad">
+  <div class="shead">
+    <h2 class="serif">People</h2>
+    <p style="margin:0;max-width:34em;color:var(--soft)">Pian Barucci è un'azienda agricola biologica a San Piero, nel Mugello, dal 1960. Vigna, arnie, orto, prati da fieno, boschi e animali.</p>
+  </div>
+  <div class="mosaic u">
+    <figure class="w t"><img src="/img/vendemmia.jpg" alt="La vendemmia vista dall'alto, persone tra i filari" loading="lazy"></figure>
+    <figure><img src="/img/miele-vasetti.jpg" alt="Vasetti di miele di acacia ed erica controluce" loading="lazy"></figure>
+    <figure><img src="/img/toppa-mucca.jpg" alt="Toppa a forma di mucca in tessuto mimetico" loading="lazy"></figure>
+    <figure><img src="/img/apicoltore.jpg" alt="Apicoltore con la tuta bianca recupera uno sciame" loading="lazy"></figure>
+    <figure><img src="/img/gallo.jpg" alt="Un gallo bianco davanti a una rotoballa di fieno" loading="lazy"></figure>
+    <figure class="w"><img src="/img/fieno-trattore.jpg" alt="Pausa sul rimorchio carico d'erba accanto al trattore verde" loading="lazy"></figure>
+    <figure><img src="/img/trattore.jpg" alt="Il cruscotto del vecchio trattore arancione tra i filari" loading="lazy"></figure>
+    <figure><img src="/img/funghi.jpg" alt="Funghi tra le foglie di quercia" loading="lazy"></figure>
+    <figure><img src="/img/carro.jpg" alt="Vecchio carro di legno dipinto del 1950 sotto gli alberi" loading="lazy"></figure>
+    <figure><img src="/img/salopette-rimorchio.jpg" alt="Salopette da lavoro seduto sul rimorchio rosso" loading="lazy"></figure>
+    <figure><img src="/img/angelo-neve.jpg" alt="Ragazza che fa l'angelo nella neve" loading="lazy" style="object-position:50% 30%"></figure>
+    <figure><img src="/img/capretto.jpg" alt="Ragazzo con un capretto in braccio nella stalla" loading="lazy" style="object-position:50% 40%"></figure>
+    <figure><img src="/img/mucca-carezza.jpg" alt="Una carezza al vitello al recinto" loading="lazy"></figure>
+    <figure><img src="/img/mucca-pascolo.jpg" alt="Mucca al pascolo sotto la vigna, con la torre sulla collina" loading="lazy" style="object-position:50% 70%"></figure>
+    <figure><img src="/img/pollaio.jpg" alt="Ragazzo in salopette che apre il pollaio di legno" loading="lazy"></figure>
+    <figure><img src="/img/vigna-potatura.jpg" alt="Anziano che lega i tralci in vigna" loading="lazy" style="object-position:50% 30%"></figure>
+    <figure class="w"><img src="/img/miele-margherite.jpg" alt="Due bottiglie di miele tra le margherite" loading="lazy"></figure>
+    <figure class="w"><img src="/img/uva.jpg" alt="Uva nera appena vendemmiata" loading="lazy"></figure>
+  </div>
+  <div class="pillars">
+    <div class="u">Vigna<p style="text-transform:none">Filari che vendemmiamo a settembre, tutti insieme e a mano.</p></div>
+    <div class="u">Api<p style="text-transform:none">Le arnie tra i prati danno miele di acacia e di erica.</p></div>
+    <div class="u">Ricamo<p style="text-transform:none">Ogni salopette porta una pianta del podere.</p></div>
+    <div class="u">Legno<p style="text-transform:none">Taglieri incisi con la nostra mucca, dalla cucina alla tavola.</p></div>
+  </div>
+</section>
+
+<footer class="pad u">
+  <div class="cols">
+    <span class="footlogo" aria-hidden="true"></span>
+    <div><h4>Shop</h4><ul><li><a href="#shop">Shop</a></li></ul></div>
+    <div><h4>Podere</h4><ul><li><a href="#bosco">Bosco</a></li><li><a href="chi-siamo.html">Chi siamo</a></li><li><a href="soggiorna.html">Soggiorna</a></li><li><a href="#attivita">Attività</a></li><li><a href="#podere">People</a></li></ul></div>
+    <div><h4>Contatti</h4><ul><li><a href="https://www.instagram.com/pianbarucci/">Instagram</a></li><li><a href="https://www.airbnb.it/rooms/19380032">Airbnb</a></li><li><a href="mailto:pianbarucci@gmail.com" style="text-transform:none">pianbarucci@gmail.com</a></li></ul></div>
+  </div>
+  <div class="legal">© 2026 Pian Barucci · San Piero (FI), Mugello, Toscana</div>
+</footer>
+</body>
+</html>
