@@ -19,3 +19,11 @@ dist/
 
 # Configurazione locale dell'anteprima
 .claude/
+
+# Riprese originali della fototrappola: online va solo il montaggio
+public/video/2026-*.mp4
+public/video/Pian Barucci fototrappola.mp4
+
+# Immagini: quelle già caricate restano nel repository, perché il sito le usa.
+# Per aggiungerne una nuova: git add -f public/img/nome.jpg
+public/img/
