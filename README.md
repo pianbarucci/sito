@@ -21,6 +21,7 @@ Aprire `index.html` con un doppio clic non funziona: serve uno di questi comandi
 ```
 index.html              Home
 soggiorna.html          La casa
+design-lab.html         Salopette ricamate e video del ricamo
 chi-siamo.html          La storia
 src/styles/style.css    Stile di tutto il sito (colori in alto, in :root)
 src/ts/main.ts          Avvia le parti interattive
@@ -33,7 +34,7 @@ public/llms.txt         Copia identica: è il nome cercato per convenzione
 dist/                   Sito finito, creato da npm run build
 ```
 
-Barra in alto, menu e piè di pagina sono ripetuti nelle tre pagine HTML: se ne cambi uno, cambia anche gli altri.
+Barra in alto, menu e piè di pagina sono ripetuti nelle quattro pagine HTML: se ne cambi uno, cambia anche gli altri.
 Se cambi `llm.txt`, copia le modifiche anche in `llms.txt`.
 
 ## Pubblicare su GitHub Pages

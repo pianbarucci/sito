@@ -12,6 +12,7 @@ export default defineConfig({
       input: {
         home: page('./index.html'),
         soggiorna: page('./soggiorna.html'),
+        designLab: page('./design-lab.html'),
         chiSiamo: page('./chi-siamo.html'),
       },
     },

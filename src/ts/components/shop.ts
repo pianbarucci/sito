@@ -29,7 +29,8 @@ function card(product: Product): string {
 
 export function initShop(): void {
   const grid = byId('grid');
-  if (!grid) return;
+  if (!grid || visibleCategories.length === 0) return;
+  need('shop').hidden = false;
   const chips = need('chips');
   let selected: Category | 'Tutto' = 'Tutto';
 

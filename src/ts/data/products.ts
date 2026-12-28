@@ -14,8 +14,11 @@ export interface Product {
   price: number;
 }
 
-/** Categorie visibili nel sito. Aggiungi qui le altre quando vuoi mostrarle. */
-export const visibleCategories: Category[] = ['Foulard'];
+/**
+ * Categorie visibili nello shop. Se la lista è vuota la sezione resta nascosta.
+ * Per rimettere le bandane: ['Foulard'].
+ */
+export const visibleCategories: Category[] = [];
 
 /** ATTENZIONE: prezzi e taglie vengono dalla bozza, controllali prima di pubblicare. */
 export const products: Product[] = [

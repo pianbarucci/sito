@@ -73,7 +73,7 @@ export function initNav(): void {
       (entries) => entries.forEach((e) => e.isIntersecting && setActive(e.target.id, 'true')),
       { rootMargin: '-45% 0px -50% 0px' },
     );
-    ['top', 'shop', 'bosco', 'attivita', 'podere'].forEach((id) => observer.observe(need(id)));
+    ['top', 'bosco', 'attivita', 'podere'].forEach((id) => observer.observe(need(id)));
   } else {
     setActive(page, 'page');
   }
@@ -106,7 +106,7 @@ export function initNav(): void {
   };
   addEventListener('scroll', place, { passive: true });
   addEventListener('resize', () => {
-    if (innerWidth > 700 && isOpen()) setMenu(false);
+    if (innerWidth > 860 && isOpen()) setMenu(false);
     refresh();
   });
   refresh();

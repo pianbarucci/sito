@@ -54,9 +54,9 @@ export function initTrapVideo(): void {
   ).observe(video);
 }
 
-/** I due video verticali: partono quando entrano nello schermo. */
+/** I video verticali: partono quando entrano nello schermo. */
 export function initStoryVideos(): void {
-  const videos = document.querySelectorAll<HTMLVideoElement>('.duo video');
+  const videos = document.querySelectorAll<HTMLVideoElement>('.duo video, .lab-video video');
   if (reducedMotion()) {
     videos.forEach((video) => (video.controls = true));
     return;
